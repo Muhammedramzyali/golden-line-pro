@@ -31,5 +31,17 @@
         "12:9C:4B:96:6A:D2:29:44:68:13:05:30:80:CE:C1:C5:C8:A8:42:60:CD:11:82:E6:B6:BA:DD:2B:14:59:8A:7F"
       ]
     }
+  },
+  {
+    "relation": [
+      "delegate_permission/common.handle_all_urls"
+    ],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "com.goldenlinepro.app",
+      "sha256_cert_fingerprints": [
+        "PUT_YOUR_SHA256_FINGERPRINT_HERE"
+      ]
+    }
   }
 ]
