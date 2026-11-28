@@ -5,7 +5,7 @@
       "headers": [
         {
           "key": "Content-Type",
-          "value": "application/json"
+          "value": "application/json; charset=utf-8"
         },
         {
           "key": "Access-Control-Allow-Origin",
@@ -65,7 +65,39 @@
       "destination": "/index.html"
     },
     {
-      "source": "/((?!\\.well-known|privacy\\.html|terms\\.html).*)",
+      "source": "/profile",
+      "destination": "/profile.html"
+    },
+    {
+      "source": "/profile/:id*",
+      "destination": "/profile.html"
+    },
+    {
+      "source": "/store",
+      "destination": "/store.html"
+    },
+    {
+      "source": "/store/:id*",
+      "destination": "/store.html"
+    },
+    {
+      "source": "/post",
+      "destination": "/post.html"
+    },
+    {
+      "source": "/post/:id*",
+      "destination": "/post.html"
+    },
+    {
+      "source": "/product",
+      "destination": "/product.html"
+    },
+    {
+      "source": "/product/:id*",
+      "destination": "/product.html"
+    },
+    {
+      "source": "/((?!\\.well-known|privacy\\.html|terms\\.html|profile\\.html|store\\.html|post\\.html|product\\.html).*)",
       "destination": "/index.html"
     }
   ]
