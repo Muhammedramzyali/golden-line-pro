@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html dir="rtl" lang="ar">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>سلة مشتريات مشتركة | Golden Line Pro</title>
+  <meta name="description" content="افتح سلة المشتريات المشتركة وعدّل عليها أو أتمم الطلب مباشرة عبر تطبيق Golden Line Pro.">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Golden Line Pro">
+  <meta property="og:title" content="سلة مشتريات مشتركة | Golden Line Pro">
+  <meta property="og:description" content="تمت مشاركة سلة مشتريات معك عبر Golden Line Pro. افتحها الآن في التطبيق لاستعراضها وإتمام الطلب.">
+  <meta property="og:image" content="https://golden-line-pro.vercel.app/ic_logo_golden.png">
+  <meta name="twitter:card" content="summary">
+  <meta name="twitter:title" content="سلة مشتريات مشتركة | Golden Line Pro">
+  <meta name="twitter:description" content="تمت مشاركة سلة مشتريات معك عبر Golden Line Pro. افتحها الآن في التطبيق لاستعراضها وإتمام الطلب.">
+  <link rel="icon" type="image/png" href="/ic_logo_golden.png">
+  <link rel="apple-touch-icon" href="/ic_logo_golden.png">
+  <link rel="stylesheet" href="/css/app-link.css">
+</head>
+<body data-route-type="shared-cart">
+  <main class="landing-shell">
+    <section class="landing-card" aria-labelledby="page-title">
+      <div class="brand-row">
+        <div class="brand-logo-wrap">
+          <img class="brand-logo" src="/ic_logo_golden.png" alt="شعار Golden Line Pro">
+        </div>
+        <span class="brand-name">GOLDEN LINE PRO</span>
+      </div>
+
+      <div class="type-badge">سلة مشتريات مشتركة</div>
+      <h1 id="page-title" class="card-title">فتح السلة المشتركة في التطبيق</h1>
+      <p class="card-desc">استعرض المنتجات المختارة في هذه السلة، وعدّل الكميات أو أتمم عملية الشراء مباشرة عبر تطبيق Golden Line Pro.</p>
+
+      <div id="target-chip" class="meta-chip">
+        <span>رمز السلة:</span>
+        <strong id="target-chip-value"></strong>
+      </div>
+
+      <div id="app-missing-banner" class="missing-banner">
+        لم يتم العثور على تطبيق <strong>Golden Line Pro</strong> مثبتاً على هذا الجهاز بعد، أو أن المتصفح الداخلي منع الفتح التلقائي. يمكنك نسخ رمز السلة أدناه ولصقه في شاشة السلة داخل التطبيق.
+      </div>
+
+      <div class="actions">
+        <a id="open-app-btn" class="btn btn-primary" href="goldenlinecustomer://shared-cart">
+          فتح السلة في التطبيق
+        </a>
+        <button id="copy-target-btn" type="button" class="btn btn-secondary" style="display: none;">
+          نسخ رمز السلة للاستيراد اليدوي
+        </button>
+      </div>
+
+      <p class="helper-note">إذا لم يفتح التطبيق تلقائياً من المتصفح الداخلي، انسخ رمز السلة وألصقه داخل أيقونة استيراد السلة في التطبيق.</p>
+    </section>
+
+    <nav class="footer-links" aria-label="روابط الموقع">
+      <a href="/">بوابة تتبع الطلبات</a>
+      <a href="/privacy">سياسة الخصوصية</a>
+      <a href="/terms">شروط الاستخدام</a>
+    </nav>
+  </main>
+
+  <script src="/js/app-link.js" defer></script>
+</body>
+</html>
