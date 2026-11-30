@@ -145,6 +145,23 @@ body {
   word-break: break-all;
 }
 
+.missing-banner {
+  display: none;
+  margin: 0 0 18px;
+  padding: 12px 14px;
+  border-radius: 14px;
+  background: rgba(242, 202, 80, 0.1);
+  border: 1px solid rgba(242, 202, 80, 0.35);
+  color: #f8e5a0;
+  font-size: 13px;
+  line-height: 1.6;
+  text-align: right;
+}
+
+.missing-banner.is-visible {
+  display: block;
+}
+
 .actions {
   display: flex;
   flex-direction: column;
@@ -164,6 +181,8 @@ body {
   font-weight: 700;
   text-decoration: none;
   cursor: pointer;
+  border: none;
+  font-family: inherit;
   transition: transform 0.16s ease, box-shadow 0.16s ease, background-color 0.16s ease;
 }
 
