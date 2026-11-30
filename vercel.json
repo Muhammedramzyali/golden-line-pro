@@ -73,12 +73,32 @@
       "destination": "/profile.html"
     },
     {
+      "source": "/store/:id/catalog",
+      "destination": "/catalog.html"
+    },
+    {
       "source": "/store",
       "destination": "/store.html"
     },
     {
       "source": "/store/:id*",
       "destination": "/store.html"
+    },
+    {
+      "source": "/catalog",
+      "destination": "/catalog.html"
+    },
+    {
+      "source": "/catalog/:id*",
+      "destination": "/catalog.html"
+    },
+    {
+      "source": "/shared-cart",
+      "destination": "/shared-cart.html"
+    },
+    {
+      "source": "/shared-cart/:id*",
+      "destination": "/shared-cart.html"
     },
     {
       "source": "/post",
@@ -97,7 +117,7 @@
       "destination": "/product.html"
     },
     {
-      "source": "/((?!\\.well-known|privacy\\.html|terms\\.html|profile\\.html|store\\.html|post\\.html|product\\.html).*)",
+      "source": "/((?!\\.well-known|privacy\\.html|terms\\.html|profile\\.html|store\\.html|catalog\\.html|shared-cart\\.html|post\\.html|product\\.html).*)",
       "destination": "/index.html"
     }
   ]
