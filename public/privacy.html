@@ -27,8 +27,8 @@
     </div>
     <div class="card">
       <h1>سياسة الخصوصية — GOLDEN LINE PRO</h1>
-      <div class="meta">آخر تحديث: نوفمبر 2026 • التطبيق: GOLDEN LINE PRO (com.goldenlinepro.app)</div>
-      <p style="background:#241e12;border-right:3px solid #f2ca50;padding:10px 14px;border-radius:10px;font-size:14px;"><strong>ملاحظة توضيحية:</strong> بوابة تتبع الطلبات عبر الويب عامة ولا تتطلب إنشاء حساب أو تسجيل دخول؛ وتنطبق بنود الحساب وحذف البيانات أدناه على مستخدمي تطبيق الأندرويد <strong>GOLDEN LINE PRO</strong> فقط.</p>
+      <div class="meta">آخر تحديث: ديسمبر 2026 • منظومة Golden Line (GOLDEN LINE PRO / Staff / Admin)</div>
+      <p style="background:#241e12;border-right:3px solid #f2ca50;padding:10px 14px;border-radius:10px;font-size:14px;"><strong>ملاحظة توضيحية:</strong> بوابة تتبع الطلبات عبر الويب عامة ولا تتطلب إنشاء حساب أو تسجيل دخول؛ وتنطبق بنود الحساب وحذف البيانات أدناه على مستخدمي تطبيق الأندرويد <strong>GOLDEN LINE PRO</strong>، كما تنطبق بنود تكامل فيسبوك ماسنجر على المتاجر والصفحات المربوطة بمنظومة Golden Line.</p>
       <p>نلتزم في منصة <strong>Golden Line Pro</strong> بحماية خصوصية بياناتك الشخصية وشفافية كيفية جمعها ومعالجتها عند استخدام تطبيق العملاء أو بوابة تتبع الطلبات.</p>
 
       <h2>1. البيانات التي نجمعها</h2>
@@ -54,12 +54,56 @@
       <h2>4. الأذونات والأمان</h2>
       <p>يُستخدم إذن الكاميرا والصور فقط عند رغبتك في نشر تصميم، رفع صورة منتج في المحادثة، أو تجربة المعاينة بالواقع المعزز (AR)، وتنتقل جميع البيانات عبر اتصالات مشفّرة (HTTPS/TLS).</p>
 
+      <h2 id="meta-messenger">5. تكامل Meta / Facebook Messenger Platform API</h2>
+      <p>يتيح نظام <strong>Golden Line</strong> لأصحاب المتاجر ربط صفحاتهم التجارية على فيسبوك لإدارة رسائل الزبائن والرد عليها من داخل تطبيق الموظفين (<strong>golden line STAFF</strong>). عند تفعيل هذا الربط:</p>
+      <ul>
+        <li><strong>البيانات التي يتم جمعها من محادثات الصفحات:</strong> معرف صفحة فيسبوك (<code>Page ID</code>)، اسم الصفحة، رمز الوصول المفوّض للصفحة (<code>Page Access Token</code>)، معرف المراسلة الخاص بالصفحة للزبون (<code>PSID</code>)، الاسم العام وصورة الملف الشخصي المتاحة عبر Meta Graph API، نصوص الرسائل، المرفقات (الصور والملفات)، وحالات التسليم والقراءة.</li>
+        <li><strong>الغرض من المعالجة:</strong> عرض الرسائل في صندوق الوارد الخاص بالمتجر وموظفيه المخولين فقط، وإرسال الردود النصية والصور إلى الزبائن عبر واجهة ميتا الرسمية، وإرسال تنبيهات فورية للموظف المختص بالصفحة. لا تُستخدم بيانات ماسنجر في الإعلانات ولا تُباع أو تُشارك مع أي جهة خارجية.</li>
+        <li><strong>أرشفة المرفقات وتأمينها:</strong> تُحفظ الصور والمرفقات الواردة من محادثات ماسنجر داخل مساحة تخزين سحابية خاصة ومعزولة (Cloudflare R2 Private Storage) لضمان استمرار عرضها داخل سجل المحادثة بعد انتهاء صلاحية روابط ميتا المؤقتة، ولا يمكن الوصول إليها إلا عبر روابط موقّعة مؤقتة للموظفين المخولين بهذه الصفحة فقط.</li>
+        <li><strong>فصل الصفحة وحذف البيانات:</strong> يمكن لمدير المتجر فصل صفحة فيسبوك في أي وقت من داخل تطبيق الإدارة أو من خلال إعدادات <em>تكاملات الأعمال (Business Integrations)</em> في حسابه على فيسبوك لإيقاف المزامنة وإبطال رمز الوصول فوراً. كما نوفر نقطة حذف البيانات الآلية المعتمدة من ميتا (Meta Data Deletion Callback).</li>
+      </ul>
+      <div id="data-deletion" style="background:#241e12;border:1px solid #4a3b1f;padding:14px 16px;border-radius:12px;margin-top:12px;font-size:14px;">
+        <strong>حذف بيانات Facebook Messenger (Data Deletion):</strong> لطلب حذف بيانات محادثاتك المرتبطة بصفحة فيسبوك، يمكنك إزالة صلاحية التطبيق من إعدادات فيسبوك ليتم إرسال طلب الحذف تلقائياً إلى خوادمنا، أو التواصل معنا مع تزويدنا بمعرف المحادثة/الصفحة.
+        <div id="deletion-status-box" style="display:none;margin-top:10px;padding:10px 12px;border-radius:8px;background:#162418;border:1px solid #2e6b3e;color:#d6f5de;"></div>
+      </div>
+
       <hr style="border-color:#2d2516;margin:28px 0;">
       <h1>Privacy Policy — GOLDEN LINE PRO</h1>
-      <p><strong>Scope Notice:</strong> The web order-tracking portal does not require registration or login; account, messaging, and account-deletion provisions apply exclusively to users of the <strong>GOLDEN LINE PRO</strong> Android app.</p>
+      <p><strong>Scope Notice:</strong> The web order-tracking portal does not require registration or login; account, messaging, and account-deletion provisions apply exclusively to users of the <strong>GOLDEN LINE PRO</strong> Android app, while the Meta / Facebook Messenger provisions below apply to connected merchant Facebook Pages.</p>
       <p>Golden Line Pro collects only the data strictly required to provide e-commerce discovery, order tracking, chat support, and user-generated community features (account identifier, optional delivery addresses, order history, and user-uploaded media). We never sell user data.</p>
       <p>You may permanently delete your account and personal profile directly inside the app via <strong>Profile &rarr; Account &amp; Security &rarr; Delete Account Permanently</strong>, which removes your authentication record and social/profile data immediately while preserving anonymized merchant accounting records as required by law.</p>
+
+      <h2>Meta / Facebook Messenger Platform Integration</h2>
+      <ul>
+        <li><strong>Data Collected:</strong> When a merchant connects a Facebook Page, we process the Facebook Page ID, Page name, authorized Page Access Token, the customer's Page-Scoped ID (<code>PSID</code>), public display name and profile picture returned by the Meta Graph API, message text, attachments (images/files), and delivery/read receipts.</li>
+        <li><strong>Purpose &amp; Access Isolation:</strong> Data is used strictly to route incoming Page messages to authorized staff in <strong>golden line STAFF</strong> and deliver staff replies back to Messenger. We never sell Messenger data or use it for advertising.</li>
+        <li><strong>Attachment Archiving:</strong> Inbound media attachments are archived in private, tenant-isolated Cloudflare R2 storage so conversation history remains intact after temporary Meta CDN links expire, accessible only via short-lived signed URLs to authorized store staff.</li>
+        <li><strong>Disconnecting &amp; Data Deletion:</strong> Page admins can disconnect a Page anytime from the admin app or via Facebook Business Integrations settings to revoke tokens and stop webhook processing immediately. Automated Meta Data Deletion Callback requests are processed at <code>https://wvrpjrwezjpozkoqrcqc.supabase.co/functions/v1/fb-data-deletion</code>, permanently deleting Messenger threads and messages associated with the user's PSID.</li>
+      </ul>
     </div>
   </div>
+  <script>
+    (function () {
+      var params = new URLSearchParams(window.location.search);
+      var code = params.get('deletion_code') || params.get('code');
+      if (!code) return;
+      var box = document.getElementById('deletion-status-box');
+      if (!box) return;
+      box.style.display = 'block';
+      box.textContent = 'جاري التحقق من حالة طلب حذف البيانات (' + code + ')...';
+      fetch('https://wvrpjrwezjpozkoqrcqc.supabase.co/functions/v1/fb-data-deletion?code=' + encodeURIComponent(code))
+        .then(function (r) { return r.ok ? r.json() : null; })
+        .then(function (data) {
+          if (data && data.confirmation_code) {
+            box.textContent = 'تم تنفيذ طلب حذف البيانات بنجاح — رمز التأكيد: ' + data.confirmation_code + ' (الحالة: ' + data.status + ')';
+          } else {
+            box.textContent = 'تم استلام رمز تأكيد الحذف: ' + code;
+          }
+        })
+        .catch(function () {
+          box.textContent = 'تم استلام رمز تأكيد الحذف: ' + code;
+        });
+    })();
+  </script>
 </body>
 </html>
