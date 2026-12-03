@@ -57,6 +57,10 @@
       "destination": "/terms.html"
     },
     {
+      "source": "/oauth-return",
+      "destination": "/oauth-return.html"
+    },
+    {
       "source": "/order/:id*",
       "destination": "/index.html"
     },
@@ -117,7 +121,7 @@
       "destination": "/product.html"
     },
     {
-      "source": "/((?!\\.well-known|privacy\\.html|terms\\.html|profile\\.html|store\\.html|catalog\\.html|shared-cart\\.html|post\\.html|product\\.html).*)",
+      "source": "/((?!\\.well-known|privacy\\.html|terms\\.html|oauth-return\\.html|profile\\.html|store\\.html|catalog\\.html|shared-cart\\.html|post\\.html|product\\.html).*)",
       "destination": "/index.html"
     }
   ]
